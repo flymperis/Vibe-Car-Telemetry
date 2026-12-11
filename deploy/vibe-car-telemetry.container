@@ -6,12 +6,12 @@ After=network-online.target
 Image=localhost/vibe-car-telemetry:latest
 ContainerName=vibe-car-telemetry
 Network=homelab.network
-PublishPort=127.0.0.1:8095:8095
+PublishPort=8095:8095
 Volume=/var/mnt/data/appdata/vibe-car-telemetry:/app/data:Z
 Environment=TZ=Europe/Athens
 Environment=PORT=8095
 Environment=DATA_DIR=/app/data
-Environment=PUBLIC_URL=https://bazzite-server.tail8c4196.ts.net:8445
+Environment=PUBLIC_URL=http://100.67.225.48:8095
 
 [Service]
 Restart=always
