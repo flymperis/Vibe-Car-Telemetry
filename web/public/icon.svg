@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0B0E11"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#242C38" stroke-width="10"/>
+  <path d="M 118 338 A 164 164 0 1 1 394 338" fill="none" stroke="#242C38" stroke-width="26" stroke-linecap="round"/>
+  <path d="M 118 338 A 164 164 0 0 1 364 146" fill="none" stroke="#F59E0B" stroke-width="26" stroke-linecap="round"/>
+  <path d="M 374 160 A 164 164 0 0 1 394 338" fill="none" stroke="#EF4444" stroke-width="26" stroke-linecap="round"/>
+  <line x1="256" y1="268" x2="346" y2="178" stroke="#E6EDF3" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="256" cy="268" r="22" fill="#F59E0B"/>
+  <rect x="176" y="346" width="160" height="44" rx="10" fill="#12161C" stroke="#242C38" stroke-width="4"/>
+  <text x="256" y="376" text-anchor="middle" font-family="monospace" font-weight="700" font-size="26" fill="#E6EDF3">OBD-II</text>
+</svg>

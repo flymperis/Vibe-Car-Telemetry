@@ -1,0 +1,71 @@
+export const DTC_DICTIONARY = {
+  P0100: 'Mass or Volume Air Flow (MAF) Circuit Malfunction',
+  P0101: 'MAF Sensor Circuit Range/Performance',
+  P0102: 'MAF Sensor Circuit Low Input',
+  P0103: 'MAF Sensor Circuit High Input',
+  P0106: 'MAP/BARO Circuit Range/Performance',
+  P0110: 'Intake Air Temperature (IAT) Circuit Malfunction',
+  P0113: 'Intake Air Temperature Sensor High Input',
+  P0115: 'Engine Coolant Temperature (ECT) Circuit Malfunction',
+  P0116: 'Engine Coolant Temperature Range/Performance',
+  P0117: 'Engine Coolant Temperature Circuit Low Input',
+  P0118: 'Engine Coolant Temperature Circuit High Input',
+  P0120: 'Throttle/Pedal Position Sensor Circuit Malfunction',
+  P0128: 'Coolant Thermostat (Temp Below Regulating Temperature)',
+  P0130: 'O2 Sensor Circuit (Bank 1 Sensor 1)',
+  P0131: 'O2 Sensor Circuit Low Voltage (Bank 1 Sensor 1)',
+  P0133: 'O2 Sensor Circuit Slow Response (Bank 1 Sensor 1)',
+  P0135: 'O2 Sensor Heater Circuit (Bank 1 Sensor 1)',
+  P0136: 'O2 Sensor Circuit (Bank 1 Sensor 2)',
+  P0141: 'O2 Sensor Heater Circuit (Bank 1 Sensor 2)',
+  P0171: 'System Too Lean (Bank 1)',
+  P0172: 'System Too Rich (Bank 1)',
+  P0174: 'System Too Lean (Bank 2)',
+  P0175: 'System Too Rich (Bank 2)',
+  P0201: 'Injector Circuit Malfunction - Cylinder 1',
+  P0202: 'Injector Circuit Malfunction - Cylinder 2',
+  P0203: 'Injector Circuit Malfunction - Cylinder 3',
+  P0204: 'Injector Circuit Malfunction - Cylinder 4',
+  P0234: 'Turbocharger / Supercharger Overboost Condition',
+  P0299: 'Turbocharger / Supercharger Underboost Condition',
+  P0300: 'Random / Multiple Cylinder Misfire Detected',
+  P0301: 'Cylinder 1 Misfire Detected',
+  P0302: 'Cylinder 2 Misfire Detected',
+  P0303: 'Cylinder 3 Misfire Detected',
+  P0304: 'Cylinder 4 Misfire Detected',
+  P0325: 'Knock Sensor 1 Circuit Malfunction',
+  P0335: 'Crankshaft Position Sensor A Circuit Malfunction',
+  P0340: 'Camshaft Position Sensor A Circuit Malfunction',
+  P0400: 'Exhaust Gas Recirculation (EGR) Flow Malfunction',
+  P0401: 'EGR Flow Insufficient Detected',
+  P0420: 'Catalyst System Efficiency Below Threshold (Bank 1)',
+  P0430: 'Catalyst System Efficiency Below Threshold (Bank 2)',
+  P0440: 'Evaporative Emission (EVAP) Control System Malfunction',
+  P0441: 'EVAP Incorrect Purge Flow',
+  P0442: 'EVAP System Leak Detected (Small Leak)',
+  P0455: 'EVAP System Leak Detected (Gross Leak)',
+  P0456: 'EVAP System Leak Detected (Very Small Leak)',
+  P0500: 'Vehicle Speed Sensor Malfunction',
+  P0505: 'Idle Control System Malfunction',
+  P0507: 'Idle Control System RPM Higher Than Expected',
+  P0562: 'System Voltage Low (Battery / Alternator)',
+  P0563: 'System Voltage High (Alternator Regulator)',
+  P0600: 'Serial Communication Link Malfunction',
+  P0700: 'Transmission Control System Malfunction',
+  P2002: 'Diesel Particulate Filter (DPF) Efficiency Below Threshold',
+  P2101: 'Throttle Actuator Control Motor Circuit Range/Performance',
+  P2138: 'Throttle/Pedal Position Sensor D/E Voltage Correlation',
+  P2270: 'O2 Sensor Signal Stuck Lean (Bank 1 Sensor 2)',
+  U0100: 'Lost Communication With ECM/PCM',
+  U0101: 'Lost Communication With TCM'
+};
+
+export function describeDtc(code) {
+  const clean = String(code || '').trim().toUpperCase();
+  if (DTC_DICTIONARY[clean]) return DTC_DICTIONARY[clean];
+  if (clean.startsWith('P')) return 'Powertrain Diagnostic Code';
+  if (clean.startsWith('C')) return 'Chassis Diagnostic Code';
+  if (clean.startsWith('B')) return 'Body Diagnostic Code';
+  if (clean.startsWith('U')) return 'Network / CAN Bus Communication Code';
+  return 'Unknown OBD-II Diagnostic Code';
+}
